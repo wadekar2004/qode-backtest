@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background-color: #0A0D10; }
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #E7EAEE;
+}
+
+.num {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #11161B; }
+::-webkit-scrollbar-thumb { background: #232B33; border-radius: 4px; }
+
+input:focus, select:focus, button:focus-visible {
+  outline: 2px solid #D9A441;
+  outline-offset: 1px;
+}
